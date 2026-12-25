@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+
+# Do not commit raw market data or local verification outputs to this public repo
+*.npz
+*.parquet
+data/
+data_local/
+verification/
+results/
